@@ -13,7 +13,7 @@ function renderList(logs) {
 function refresh() {
   chrome.storage.local.get(["timeLogs"], (result) => {
     const logs = result.timeLogs || {};
-    renderList(logs);
+    renderList(logs)
   });
 }
 
